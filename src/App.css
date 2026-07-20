@@ -1,0 +1,50 @@
+/* Global styles */*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#0e0e0e;
+
+    color:white;
+
+    font-family:Inter,sans-serif;
+
+}
+
+.app{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+
+    background:
+    radial-gradient(circle at top,#ffd40022,transparent 60%),
+    #0d0d0d;
+
+}
+
+.container{
+
+    width:850px;
+
+    background:#181818;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.5);
+
+    border:2px solid #ffd400;
+
+}

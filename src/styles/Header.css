@@ -1,0 +1,103 @@
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:30px;
+
+    background:#101010;
+
+    border-bottom:2px solid #ffd400;
+
+}
+
+.header-left{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#ffd400;
+
+    color:black;
+
+}
+
+.header h1{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:5px;
+
+}
+
+.header p{
+
+    color:#aaaaaa;
+
+    font-size:15px;
+
+}
+
+.header-stats{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.stat{
+
+    background:#202020;
+
+    border:2px solid #ffd400;
+
+    border-radius:15px;
+
+    padding:12px 22px;
+
+    text-align:center;
+
+}
+
+.stat span{
+
+    display:block;
+
+    font-size:26px;
+
+    font-weight:bold;
+
+    color:#ffd400;
+
+}
+
+.stat small{
+
+    color:white;
+
+}

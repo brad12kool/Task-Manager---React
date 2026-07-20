@@ -1,0 +1,59 @@
+.tabs{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    padding:20px;
+
+    background:#141414;
+
+}
+
+.tab{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:12px 28px;
+
+    border-radius:50px;
+
+    background:#292929;
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+.tab span{
+
+    margin-left:10px;
+
+    color:#ffd400;
+
+    font-weight:bold;
+
+}
+
+.tab:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.active{
+
+    background:#ffd400;
+
+    color:black;
+
+    font-weight:bold;
+
+}

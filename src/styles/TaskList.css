@@ -1,0 +1,35 @@
+.task-list{
+
+    padding:10px;
+
+    max-height:500px;
+
+    overflow-y:auto;
+
+}
+
+.task-list::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.task-list::-webkit-scrollbar-thumb{
+
+    background:#ffd400;
+
+    border-radius:20px;
+
+}
+
+.empty{
+
+    padding:80px;
+
+    text-align:center;
+
+    color:#ffd400;
+
+    font-size:22px;
+
+}

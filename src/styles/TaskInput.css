@@ -1,0 +1,89 @@
+.task-input{
+
+    display:flex;
+
+    gap:15px;
+
+    padding:25px;
+
+    background:#181818;
+
+}
+
+.task-input input{
+
+    flex:1;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#262626;
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.task-input input:focus{
+
+    box-shadow:0 0 0 2px #ffd400;
+
+}
+
+.priority-btn{
+
+    width:100px;
+
+    border:none;
+
+    background:#333;
+
+    color:#ffd400;
+
+    font-weight:bold;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.priority-btn:hover{
+
+    background:#444;
+
+}
+
+.add-btn{
+
+    width:60px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ffd400;
+
+    color:black;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.add-btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 15px #ffd40088;
+
+}
